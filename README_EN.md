@@ -70,7 +70,7 @@ No desktop relay and no third-party server app required on your TV. As long as y
 3. Connect your iPhone and press Run (`Cmd + R`).
 
 ### Option 2: Sideload Unsigned IPA
-Download the latest `ADBuddy_v18.ipa` from [GitHub Releases](https://github.com/Stingraphic/ADBuddy/releases) and install it with AltStore, SideStore, or your preferred signing tool.
+Download the latest `ADBuddy-v1.18-iOS-unsigned.ipa` from [GitHub Releases](https://github.com/Stingraphic/ADBuddy/releases) and install it with AltStore, SideStore, or your preferred signing tool.
 
 > **TV Setup**: Enable **Developer Options** on your Android TV (**Settings → About → tap Build Number**), then turn on **USB / Network ADB Debugging**. On first connection, accept the "Always allow from this computer" prompt on your TV screen.
 

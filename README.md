@@ -71,7 +71,7 @@ iOS 16+
 3. 连接 iPhone 真机直接运行安装。
 
 ### 方式二：使用未签名包自签（Sideload）
-前往 [GitHub Releases](https://github.com/Stingraphic/ADBuddy/releases) 下载最新 `ADBuddy_v18.ipa`（或后续版本），通过 AltStore / SideStore / 个人签名工具签名安装。
+前往 [GitHub Releases](https://github.com/Stingraphic/ADBuddy/releases) 下载最新 `ADBuddy-v1.18-iOS-unsigned.ipa`（或后续版本），通过 AltStore / SideStore / 个人签名工具签名安装。
 
 > **使用前准备（电视端）**：请在 Android 电视的 **设置 → 关于本机** 中连续点击版本号开启「开发者模式」，并在 **开发者选项** 中打开 **USB 调试 / 网络 ADB 调试**；首次连接时请在电视屏幕上勾选「始终允许使用这台计算机进行调试」并确认。
 
