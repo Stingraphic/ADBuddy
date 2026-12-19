@@ -23,6 +23,7 @@ iOS 16+
 
 No desktop relay and no third-party server app required on your TV. As long as your iPhone and Android TV are on the same local Wi-Fi network, ADBuddy lets you control your TV, capture screenshots/screen recordings, push files, and sideload APKs directly from iOS over the native ADB protocol.
 
+<p align="center">\n  <img src="docs/animations/ADBuddy.svg" width="100%" alt="ADBuddy animated demo" />\n</p>\n
 ## Screenshots
 
 <p align="center">
