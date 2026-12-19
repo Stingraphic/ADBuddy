@@ -23,7 +23,11 @@ iOS 16+
 
 无需电脑中转、无需在电视端安装任何第三方服务端，只要 iPhone 与 Android 电视处于同一局域网，即可通过纯原生 Swift 实现的无线 ADB 协议实现低延迟遥控、截屏录屏、APK 无线安装、文件管理与系统级调试。
 
-\n<p align="center">\n  <img src="docs/animations/ADBuddy.svg" width="100%" alt="ADBuddy 动画演示" />\n</p>\n
+
+<p align="center">
+  <img src="docs/animations/ADBuddy.svg" width="100%" alt="ADBuddy 动画演示" />
+</p>
+
 ## 界面预览
 
 <p align="center">
